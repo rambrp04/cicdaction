@@ -10,6 +10,12 @@ public class HomeController {
     public String home() {
         return """
              Hello from Osmania DevOps with DevSecOps.
+            JAVA Application is Running !
+            Successfully deployed using:
+            Java Sprint Boot
+            Docker
+            Kubernetes
+            Hello from Localhosty !
             """;
     }
 
