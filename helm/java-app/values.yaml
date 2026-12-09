@@ -5,7 +5,7 @@
 replicaCount: 1
 
 image:
-  repository: rams004/java_main-app
+  repository: rams004/java-main-app
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
   tag: "41193664046"
