@@ -60,7 +60,7 @@ jobs:
           context: .
           file: ./Dockerfile
           push: true
-          tags: ${{ secrets.DOCKER_USERNAME }}/java-app:${{ github.run_id }}
+          tags: ${{ secrets.DOCKER_USERNAME }}/java-main-app:${{ github.run_id }}
 
 
   # -------------------------
@@ -80,7 +80,7 @@ jobs:
 
       - name: Update Image Tag in Helm Chart
         run: |
-          sed -i 's/tag: .*/tag: "${{ github.run_id }}"/' helm/java-app/values.yaml
+          sed -i 's/tag: .*/tag: "${{ github.run_id }}"/' helm/java-main-app/values.yaml
 
       - name: Commit and Push Changes
         run: |
