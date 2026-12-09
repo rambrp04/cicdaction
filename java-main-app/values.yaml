@@ -46,4 +46,4 @@ ingress:
       paths:
         - path: /
           pathType: ImplementationSpecific
->>>>>>> ea3f7af270642cec53c00e196ae307d4eab785cb:helm/java-app/values.yaml
+>>>>>>> ea3f7af270642cec53c00e196ae307d4eab785cb:helm/java-main-app/values.yaml
